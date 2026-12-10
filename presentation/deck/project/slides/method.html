@@ -1,0 +1,10 @@
+<section id="method" class="alt">
+<p class="eyebrow">Data and method</p>
+<h2>A household signing a €200k, 25-year loan every month from 2005 to 2023</h2>
+<div class="row fade-in" style="flex:1;">
+<div class="card"><p class="tag">Data · all free</p><h3>Real Spanish mortgage rates</h3><p>ECB rates on new fixed and variable loans, 2003–2026. Euribor, yield curve, inflation, unemployment, plus 60 years of US rate cycles to learn from.</p></div>
+<div class="card"><p class="tag">Models</p><h3>Three ML forecasters, four benchmarks</h3><p>Ridge, random forest, gradient boosting (main, declared in advance) against the no-change rule, market forward rates, always fixed and always variable.</p></div>
+<div class="card"><p class="tag">Fair test</p><h3>Purged walk-forward</h3><p>217 decisions. Retrained each January on data known then, with publication lags, and rows whose 5-year outcome was still unknown purged. Scored in euros.</p></div>
+</div>
+<aside>I used ECB rates on new Spanish mortgages, trained three models on eleven indicators plus sixty years of US rate cycles, and simulated a 200,000-euro loan every month from 2005 to 2023, using only data known that day.</aside>
+</section>

@@ -1,0 +1,16 @@
+<section id="backup-robustness" class="alt">
+<p class="eyebrow">Backup · robustness</p>
+<h2>The ranking holds across designs</h2>
+<table class="money small">
+<tr><th>Design (saving vs always fixed)</th><th>No-change rule</th><th>Gradient boosting</th><th>Random forest</th><th>Ridge</th><th>Always variable</th></tr>
+<tr><td>Main: 5-year horizon</td><td class="n">€7,859</td><td class="n">€6,716</td><td class="n">€7,390</td><td class="n">€6,155</td><td class="n">€6,899</td></tr>
+<tr><td>3-year horizon</td><td class="n">€4,380</td><td class="n">€3,988</td><td class="n">€4,281</td><td class="n">€3,532</td><td class="n">€3,176</td></tr>
+<tr><td>10-year horizon</td><td class="n">€24,628</td><td class="n">€15,013</td><td class="n">€18,963</td><td class="n">€0</td><td class="n">€30,438</td></tr>
+<tr><td>Constant 1-point spread</td><td class="n">€9,797</td><td class="n">€9,952</td><td class="n">€10,018</td><td class="n">€10,109</td><td class="n">€10,537</td></tr>
+<tr><td>Fixed = any fixation over 1 year</td><td class="n">€5,891</td><td class="n">€3,387</td><td class="n">€4,412</td><td class="n">€2,479</td><td class="n">€4,902</td></tr>
+<tr><td>Euro-only training</td><td class="n">€7,859</td><td class="n">€6,710</td><td class="n">€7,507</td><td class="n">€6,430</td><td class="n">€6,899</td></tr>
+<tr class="main"><td>Exploratory: no rate-level features, 5 years</td><td class="n">€7,859</td><td class="n">€8,335</td><td class="n">€8,565</td><td class="n">€8,565</td><td class="n">€6,899</td></tr>
+</table>
+<p style="font-size:26px;">The no-change rule beats gradient boosting in 5 of 6 designs. The exploratory variant was designed after seeing the results, so it is a hypothesis to test on new data, not evidence.</p>
+<aside>Backup for questions. Each row is a full re-run of the walk-forward test.</aside>
+</section>
