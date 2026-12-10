@@ -1,0 +1,22 @@
+{
+  "us_10y": {
+    "downloaded": "2026-12-09",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10"
+  },
+  "us_1y": {
+    "downloaded": "2026-12-09",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS1"
+  },
+  "us_3m": {
+    "downloaded": "2026-12-09",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS"
+  },
+  "us_cpi": {
+    "downloaded": "2026-12-09",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
+  },
+  "us_unemployment": {
+    "downloaded": "2026-12-09",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
+  }
+}
