@@ -1,0 +1,262 @@
+{
+  "decisions": 217,
+  "first_decision": "2005-01",
+  "last_decision": "2023-01",
+  "share_oracle_variable_pct": 70.96774193548387,
+  "saving_Always fixed": 0.0,
+  "hit_Always fixed": 29.03225806451613,
+  "shock_Always fixed": 0.0,
+  "saving_Always variable": 6898.747162465916,
+  "hit_Always variable": 70.96774193548387,
+  "shock_Always variable": 14.935217638766336,
+  "saving_No change": 7858.941416334665,
+  "hit_No change": 76.95852534562212,
+  "shock_No change": 9.356493360007043,
+  "saving_Market": 6495.384413586374,
+  "hit_Market": 67.2811059907834,
+  "shock_Market": 7.049854695442315,
+  "saving_Ridge": 6155.056504305286,
+  "hit_Ridge": 61.29032258064516,
+  "shock_Ridge": 5.037414901776378,
+  "saving_RandomForest": 7390.138855599607,
+  "hit_RandomForest": 72.81105990783409,
+  "shock_RandomForest": 9.492680945115548,
+  "saving_GradientBoosting": 6715.71997881498,
+  "hit_GradientBoosting": 68.20276497695853,
+  "shock_GradientBoosting": 9.138874673935678,
+  "saving_Oracle": 10936.331856042556,
+  "hit_Oracle": 100.0,
+  "shock_Oracle": 2.8095403450867718,
+  "no_change_share_of_oracle_pct": 71.86085352734091,
+  "r2_No change": 0.0,
+  "bias_No change": 0.004455401152073623,
+  "r2_Market": -58.67624664858939,
+  "bias_Market": 0.7153047734685268,
+  "r2_Ridge": -71.23559857028646,
+  "bias_Ridge": 1.1073735709553179,
+  "r2_RandomForest": -35.14897798670851,
+  "bias_RandomForest": 0.4122120434527972,
+  "r2_GradientBoosting": -64.18522351641268,
+  "bias_GradientBoosting": 0.6795633424447889,
+  "case2022": {
+    "euribor": -0.4766667,
+    "fixed_rate": 1.33,
+    "variable_rate": 1.32,
+    "pay_fixed": 783.9967200566507,
+    "pay_variable_start": 783.0690067475238,
+    "pay_variable_max": 1251.4569017443323,
+    "extra_interest_variable": 25721.67265388002,
+    "choices": {
+      "Always fixed": false,
+      "Always variable": true,
+      "No change": false,
+      "Market": false,
+      "Ridge": false,
+      "RandomForest": true,
+      "GradientBoosting": false,
+      "Oracle": false
+    }
+  },
+  "boot": {
+    "GradientBoosting - No change": {
+      "Mean extra interest (EUR)": 1143.2214375196836,
+      "95% CI low": 204.647452126327,
+      "95% CI high": 2148.5235596349207,
+      "Share of draws model not cheaper": 0.991
+    },
+    "GradientBoosting - Market": {
+      "Mean extra interest (EUR)": -220.33556522860653,
+      "95% CI low": -2759.6651752873677,
+      "95% CI high": 2115.1540577026913,
+      "Share of draws model not cheaper": 0.425
+    },
+    "GradientBoosting - Always variable": {
+      "Mean extra interest (EUR)": 183.02718365093514,
+      "95% CI low": -4018.045586842191,
+      "95% CI high": 3822.2820188630844,
+      "Share of draws model not cheaper": 0.58
+    },
+    "GradientBoosting - Always fixed": {
+      "Mean extra interest (EUR)": -6715.71997881498,
+      "95% CI low": -15198.832452863258,
+      "95% CI high": 1829.4762374297732,
+      "Share of draws model not cheaper": 0.0655
+    },
+    "RandomForest - No change": {
+      "Mean extra interest (EUR)": 468.8025607350571,
+      "95% CI low": -982.8974890670745,
+      "95% CI high": 1913.9860128947957,
+      "Share of draws model not cheaper": 0.7415
+    },
+    "RandomForest - Market": {
+      "Mean extra interest (EUR)": -894.7544420132335,
+      "95% CI low": -4176.53235494388,
+      "95% CI high": 2082.020872080875,
+      "Share of draws model not cheaper": 0.2835
+    },
+    "RandomForest - Always variable": {
+      "Mean extra interest (EUR)": -491.3916931336913,
+      "95% CI low": -4153.20682829305,
+      "95% CI high": 2420.327504278641,
+      "Share of draws model not cheaper": 0.4415
+    },
+    "RandomForest - Always fixed": {
+      "Mean extra interest (EUR)": -7390.138855599607,
+      "95% CI low": -15928.741033762524,
+      "95% CI high": 1667.175077479641,
+      "Share of draws model not cheaper": 0.057
+    },
+    "Ridge - No change": {
+      "Mean extra interest (EUR)": 1703.8849120293783,
+      "95% CI low": -1155.1836529140144,
+      "95% CI high": 5258.733060359779,
+      "Share of draws model not cheaper": 0.8605
+    },
+    "Ridge - Market": {
+      "Mean extra interest (EUR)": 340.3279092810878,
+      "95% CI low": -2256.197578723437,
+      "95% CI high": 2826.623411868505,
+      "Share of draws model not cheaper": 0.6
+    },
+    "Ridge - Always variable": {
+      "Mean extra interest (EUR)": 743.6906581606299,
+      "95% CI low": -5618.702759229949,
+      "95% CI high": 6234.799842795699,
+      "Share of draws model not cheaper": 0.623
+    },
+    "Ridge - Always fixed": {
+      "Mean extra interest (EUR)": -6155.056504305286,
+      "95% CI low": -12491.518516055643,
+      "95% CI high": -79.52774697791358,
+      "Share of draws model not cheaper": 0.0225
+    }
+  },
+  "shap_top": {
+    "real_r1": 0.3665509328644493,
+    "r1_vs_5y": 0.24999334501498946,
+    "slope_1y_3m": 0.20744932407665517,
+    "r1": 0.1663633513202549
+  },
+  "robustness": {
+    "Main (5-year horizon)": {
+      "Always fixed": 0.0,
+      "Always variable": 6898.747162465916,
+      "No change": 7858.941416334665,
+      "Market": 6495.384413586374,
+      "Ridge": 6155.056504305286,
+      "RandomForest": 7390.138855599607,
+      "GradientBoosting": 6715.71997881498,
+      "Oracle": 10936.331856042556
+    },
+    "3-year horizon": {
+      "Always fixed": 0.0,
+      "Always variable": 3175.595690537622,
+      "No change": 4379.744121368696,
+      "Market": 4452.8372897708705,
+      "Ridge": 3532.0516048257446,
+      "RandomForest": 4280.971605493588,
+      "GradientBoosting": 3988.305090401022,
+      "Oracle": 5323.15478706471
+    },
+    "10-year horizon": {
+      "Always fixed": 0.0,
+      "Always variable": 30438.2993461437,
+      "No change": 24627.805485733792,
+      "Market": 9093.342774252196,
+      "Ridge": 0.0,
+      "RandomForest": 18962.557336839895,
+      "GradientBoosting": 15013.370059191495,
+      "Oracle": 31073.085079866218
+    },
+    "Constant 1pp spread": {
+      "Always fixed": 0.0,
+      "Always variable": 10537.299216571526,
+      "No change": 9797.059587930042,
+      "Market": 8866.254711922651,
+      "Ridge": 10109.009320055447,
+      "RandomForest": 10018.124508017456,
+      "GradientBoosting": 9952.321465311226,
+      "Oracle": 13495.830496909655
+    },
+    "Fixed = any fixation >1y": {
+      "Always fixed": 0.0,
+      "Always variable": 4901.79960192122,
+      "No change": 5891.028050141993,
+      "Market": 3536.035787824581,
+      "Ridge": 2478.8201363255694,
+      "RandomForest": 4411.792516671486,
+      "GradientBoosting": 3387.3627747804176,
+      "Oracle": 8397.044784534328
+    },
+    "Euro-only training": {
+      "Always fixed": 0.0,
+      "Always variable": 6898.747162465916,
+      "No change": 7858.941416334665,
+      "Market": 6495.384413586374,
+      "Ridge": 6429.86117089332,
+      "RandomForest": 7506.542087332875,
+      "GradientBoosting": 6710.250358326448,
+      "Oracle": 10936.331856042556
+    },
+    "[Exploratory] Main (5-year horizon)": {
+      "Always fixed": 0.0,
+      "Always variable": 6898.747162465916,
+      "No change": 7858.941416334665,
+      "Market": 6495.384413586374,
+      "Ridge": 8565.221189016702,
+      "RandomForest": 8565.221189016702,
+      "GradientBoosting": 8334.722128592883,
+      "Oracle": 10936.331856042556
+    },
+    "[Exploratory] 3-year horizon": {
+      "Always fixed": 0.0,
+      "Always variable": 3175.595690537622,
+      "No change": 4379.744121368696,
+      "Market": 4452.8372897708705,
+      "Ridge": 4462.461453886676,
+      "RandomForest": 4347.519598612582,
+      "GradientBoosting": 4166.271364145274,
+      "Oracle": 5323.15478706471
+    },
+    "[Exploratory] 10-year horizon": {
+      "Always fixed": 0.0,
+      "Always variable": 30438.2993461437,
+      "No change": 24627.805485733792,
+      "Market": 9093.342774252196,
+      "Ridge": 27428.11476196977,
+      "RandomForest": 26010.510801208704,
+      "GradientBoosting": 24895.995331344267,
+      "Oracle": 31073.085079866218
+    },
+    "[Exploratory] Constant 1pp spread": {
+      "Always fixed": 0.0,
+      "Always variable": 10537.299216571526,
+      "No change": 9797.059587930042,
+      "Market": 8866.254711922651,
+      "Ridge": 11669.389342791328,
+      "RandomForest": 11802.916520554953,
+      "GradientBoosting": 11566.797329714402,
+      "Oracle": 13495.830496909655
+    },
+    "[Exploratory] Fixed = any fixation >1y": {
+      "Always fixed": 0.0,
+      "Always variable": 4901.79960192122,
+      "No change": 5891.028050141993,
+      "Market": 3536.035787824581,
+      "Ridge": 5833.8851812895355,
+      "RandomForest": 5826.8133953012075,
+      "GradientBoosting": 5301.547996181247,
+      "Oracle": 8397.044784534328
+    },
+    "[Exploratory] Euro-only training": {
+      "Always fixed": 0.0,
+      "Always variable": 6898.747162465916,
+      "No change": 7858.941416334665,
+      "Market": 6495.384413586374,
+      "Ridge": 6479.563048568356,
+      "RandomForest": 7515.7699913778215,
+      "GradientBoosting": 6699.746410655982,
+      "Oracle": 10936.331856042556
+    }
+  }
+}
