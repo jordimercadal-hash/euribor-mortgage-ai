@@ -2,10 +2,10 @@
 
 Capstone project, *AI for Finance* (IE University, Prof. Josep Gisbert). **Type A: free application.**
 
-* **Manuscript:** [manuscript/manuscript.pdf](manuscript/manuscript.pdf) (Word: [manuscript.docx](manuscript/manuscript.docx);
+* **Manuscript:** [manuscript/manuscript.pdf](manuscript/manuscript.pdf) (Word: [manuscriptJordi.docx](manuscript/manuscriptJordi.docx);
   text source: [manuscript_template.md](manuscript/manuscript_template.md), numbers filled in from `results/`)
 * **Plain-language brief:** [PROJECT_BRIEF.md](PROJECT_BRIEF.md)
-* **Presentation:** Slides artifact (source in [presentation/deck](presentation/deck)) and [speaker notes with likely questions](presentation/speaker_notes.md)
+* **Presentation:** [Mercadal_Jordi_Capstone_Presentation.pptx](presentation/Mercadal_Jordi_Capstone_Presentation.pptx), [Fixed_or_Variable_defense.pptx](presentation/Fixed_or_Variable_defense.pptx) and [speaker notes with likely questions](presentation/speaker_notes.md)
 * **Notebook:** [notebooks/reproduce.ipynb](notebooks/reproduce.ipynb) runs everything (locally or on Colab)
 
 ## The question
@@ -32,6 +32,7 @@ first 5 years.
 ## How to reproduce
 
 ```bash
+git clone https://github.com/jordimercadal-hash/euribor-mortgage-ai.git && cd euribor-mortgage-ai
 python3.13 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -m pytest -q                       # 12 tests: look-ahead, purging, mortgage maths (1 s)
